@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Birthday Surprise ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="decoration decor-one">✿</div>
+  <div class="decoration decor-two">♡</div>
+  <div class="decoration decor-three">✧</div>
+
+  <main class="app">
+
+    <div class="topline">
+      <span>Powered by Ann</span>
+      <span>♡</span>
+    </div>
+
+    <!-- HALAMAN 1: SURAT -->
+
+    <section class="screen active" id="screen-envelope">
+
+      <p class="eyebrow">a tiny surprise for you</p>
+
+      <h1>You've got a<br>
+        <em>little letter!</em>
+      </h1>
+
+      <button class="envelope-button" id="open-letter">
+
+        <span class="envelope-heart">♥</span>
+
+        <span class="envelope">
+
+          <span class="envelope-flap"></span>
+
+          <span class="envelope-paper">
+            for you ♡
+          </span>
+
+          <span class="envelope-front"></span>
+
+        </span>
+
+        <span class="tap-hint">tap to open</span>
+
+      </button>
+
+      <p class="tiny-note">
+        santai aja, jangan buru-buru ul
+      </p>
+
+    </section>
+
+
+    <!-- MODAL SURAT -->
+
+    <div class="modal hidden" id="letter-modal">
+
+      <div class="letter-card">
+
+        <button class="close-modal" id="close-letter">×</button>
+
+        <div class="letter-stamp">♡</div>
+
+        <p class="eyebrow">A letter for you on your special day</p>
+
+        <h2>Dear, birthday star!</h2>
+
+        <p class="letter-copy">
+          Hai, selamat hari maul sedunia!
+          sebelumnya aku minta maaf karena telat, karena baru ada waktu hehehe :)
+          Semoga setiap hari ada hal yang bisa buat senang ya!
+        </p>
+
+        <p class="letter-copy">
+          semoga sehat selalu, dilancarkan rezekinya,
+          dan selalu diberkahi dengan kebahagiaan. ♡
+        </p>
+
+        <p class="signature">
+          with lots of love, ♡
+        </p>
+
+        <button class="primary-button" id="to-game">
+          Let's play! →
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- HALAMAN 2: GAME -->
+
+    <section class="screen" id="screen-game">
+
+      <p class="eyebrow">little birthday mission</p>
+
+      <h1>Catch the<br>
+        <em>tiny stars!</em>
+      </h1>
+
+      <p class="subtitle">
+        Klik 5 bintang yang bersembunyi.
+      </p>
+
+      <div class="game-board">
+
+        <span class="game-cloud cloud-a">☁</span>
+        <span class="game-cloud cloud-b">☁</span>
+
+        <button class="star star-1">✦</button>
+        <button class="star star-2">✦</button>
+        <button class="star star-3">✦</button>
+        <button class="star star-4">✦</button>
+        <button class="star star-5">✦</button>
+
+        <span class="game-sparkle sparkle-a">✧</span>
+        <span class="game-sparkle sparkle-b">✧</span>
+
+      </div>
+
+      <div class="game-progress">
+
+        <div class="progress-track">
+          <div id="progress-fill"></div>
+        </div>
+
+        <span id="star-count">0 / 5 stars</span>
+
+      </div>
+
+      <p class="game-message" id="game-message">
+        You can do it! ✨
+      </p>
+
+    </section>
+
+
+    <!-- HALAMAN 3: UCAPAN ULANG TAHUN -->
+
+    <section class="screen" id="screen-wish">
+
+      <p class="eyebrow">today is all about you</p>
+
+      <div class="wish-confetti">
+        ✧ ♡ ✧
+      </div>
+
+      <h1>Happy Birthday,<br>
+        <em>dear you!</em>
+      </h1>
+
+      <div class="wish-card">
+
+        <div class="cake">🎂</div>
+
+        <p>
+          Selamat bertambah usia!
+
+          Semoga hari-harimu selalu dipenuhi hal-hal baik,
+          tawa yang tulus, orang-orang yang menyayangimu,
+          dan banyak alasan untuk bahagia.
+        </p>
+
+        <p>
+          Semoga makin dewasa, makin bijaksana, ga nangis mulu.
+          Jangan lupa istirahat, makan enak,
+          dan tetap jadi diri sendiri.
+        </p>
+
+        <strong>
+          You're a lovely little piece of this world. ♡
+        </strong>
+
+      </div>
+
+      <button class="primary-button" id="to-flowers">
+        Open your flower gift →
+      </button>
+
+    </section>
+
+
+    <!-- HALAMAN 4: BUKET BUNGA -->
+
+    <section class="screen" id="screen-flowers">
+
+      <p class="eyebrow">a bouquet just for you</p>
+
+      <h1>Flowers for<br>
+        <em>your special day</em>
+      </h1>
+      
+<div class="bucket-photo">
+  <img src="bunga1.jpeg" alt="Birthday flower">
+
+  <div class="photo-caption">
+    a little flower for you ♡
+  </div>
+</div>
+
+        </div>
+
+        <span class="floating-heart heart-a">♡</span>
+        <span class="floating-heart heart-b">♥</span>
+
+      </div>
+
+      <p class="flower-caption">
+        A little bunch of happiness, wrapped with love.
+      </p>
+
+      <button class="primary-button" id="to-coffee">
+        One more surprise →
+      </button>
+
+    </section>
+
+
+    <!-- HALAMAN 5: VOUCHER KOPI -->
+
+    <section class="screen" id="screen-coffee">
+
+      <p class="eyebrow">one last little treat</p>
+
+      <h1>A cozy coffee<br>
+        <em>date is waiting!</em>
+      </h1>
+
+
+<div class="ice-cream-photo">
+  <img src="voucher.jpeg" alt="Birthday ice cream">
+
+</div>
+
+
+      <div class="voucher">
+
+        <div class="voucher-top">
+          <span>♡ little treat ♡</span>
+          <span>NO. 001</span>
+        </div>
+
+        <div class="coffee-art">
+
+          <div class="steam steam-one"></div>
+          <div class="steam steam-two"></div>
+
+          <div class="cup">
+
+            <div class="coffee-top"></div>
+            <div class="cup-heart">♡</div>
+
+          </div>
+
+          <div class="cup-handle"></div>
+          <div class="saucer"></div>
+
+        </div>
+
+        <p class="voucher-label">
+          YOUR BIRTHDAY VOUCHER
+        </p>
+
+        <h2>One free coffee!</h2>
+
+        <p class="voucher-desc">
+          semoga suka ya!
+        </p>
+
+        <div class="voucher-dash"></div>
+
+        <div class="voucher-bottom">
+          <span>made with love</span>
+          <span>♥ redeem anytime ♥</span>
+        </div>
+
+      </div>
+
+      <p class="final-note">
+        That's all, birthday human. Have the sweetest day! ♡
+      </p>
+
+      <button class="text-button" id="restart">
+        ↻ Replay the surprise
+      </button>
+
+    </section>
+
+
+    <footer>
+      little moments, lots of love <span>♡</span>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
